@@ -1,8 +1,8 @@
 cask "notiforward" do
-  version "1.4.2"
-  sha256 "f2129e00af2b22b5687da02598b66fe9701f8c729fe5396ec5c81c29fb399694"
+  version "1.4.3"
+  sha256 "3e71ee6aa0e611c0d57cbaaae27d59ac305d187fa8d78437e7fab69c2cfddef4"
 
-  url "https://github.com/chentao1006/NotiForward/releases/download/v1.4.2/NotiForward.dmg"
+  url "https://github.com/chentao1006/NotiForward/releases/download/v1.4.3/NotiForward.dmg"
   name "NotiForward"
   desc "Forward selected notifications to your iPhone through Bark"
   homepage "https://notiforward.ct106.com/"
