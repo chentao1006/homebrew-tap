@@ -1,6 +1,6 @@
 cask "notiforward" do
   version "1.4.3"
-  sha256 "eebe1ea838308ce4f8fa1f0ed497280130ec84899cff654d2c2a5f91379eef79"
+  sha256 "0c1ae91ae677badeef37692d242d7483ba5e39eb0ee8b2377daf9baffd16ce8d"
 
   url "https://github.com/chentao1006/NotiForward/releases/download/v1.4.3/NotiForward.dmg"
   name "NotiForward"
