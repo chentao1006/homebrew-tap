@@ -1,6 +1,6 @@
 cask "flux-monitor" do
   version "1.5.3"
-  sha256 "309c0a2609c3424ff00a630b6af0f20f1a658e5bbb4dbb581f73c8d2cafa3009"
+  sha256 "4841d51cb8c2761bdfff70c5ac2b190a6e16b7b964b5478c0893cf811568b1f1"
 
   url "https://github.com/chentao1006/FluxMonitor/releases/download/v1.5.3/FluxMonitor.dmg"
   name "Flux Monitor"
