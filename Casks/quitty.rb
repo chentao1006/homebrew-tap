@@ -1,8 +1,8 @@
 cask "quitty" do
-  version "1.1.22"
-  sha256 "9ce7e083791d5502334d20174f36465aa8fb7bdfa6009f67b1803a41e485b057"
+  version "1.1.23"
+  sha256 "277c3142f063fe33e53d1caabdea3f751bfbfbe5f09962cb7eb291d08a785f55"
 
-  url "https://github.com/chentao1006/quitty/releases/download/v1.1.22/Quitty.dmg"
+  url "https://github.com/chentao1006/quitty/releases/download/v1.1.23/Quitty.dmg"
   name "Quitty"
   desc "Quit apps automatically when their last window is closed"
   homepage "https://github.com/chentao1006/quitty"
