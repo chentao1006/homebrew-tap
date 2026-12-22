@@ -1,6 +1,6 @@
 cask "browsync" do
   version "1.3.7"
-  sha256 "0ec971019fc105f8c8e569fa8d9bab9961b4cd6a170e49e69151b8497ec53744"
+  sha256 "11637a134f6a09ba8440dd32f0b8fe1af4d10670d4778e01dd3b5f9be3482069"
 
   url "https://github.com/chentao1006/browsync/releases/download/v1.3.7/BrowSync.dmg"
   name "BrowSync"
