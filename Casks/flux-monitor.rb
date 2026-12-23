@@ -1,8 +1,8 @@
 cask "flux-monitor" do
-  version "1.5.5"
-  sha256 "50ea3b516177b2f0c2ab8ee64bee009b3f0ccb401bdbefb03887c6f657f3dc8c"
+  version "1.5.6"
+  sha256 "015a288fd9deb57734281feae836f6bcd724dcf4b87274c867f54a55c0eda0ac"
 
-  url "https://github.com/chentao1006/FluxMonitor/releases/download/v1.5.5/FluxMonitor.dmg"
+  url "https://github.com/chentao1006/FluxMonitor/releases/download/v1.5.6/FluxMonitor.dmg"
   name "Flux Monitor"
   desc "Server monitoring and management panel"
   homepage "https://github.com/chentao1006/FluxMonitor"
