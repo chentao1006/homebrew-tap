@@ -1,8 +1,8 @@
 cask "browsync" do
-  version "1.3.7"
-  sha256 "11637a134f6a09ba8440dd32f0b8fe1af4d10670d4778e01dd3b5f9be3482069"
+  version "1.3.8"
+  sha256 "540a9e5248c6a3c1548d157098183a0344956d4f27aed0e3f83355606c49becb"
 
-  url "https://github.com/chentao1006/browsync/releases/download/v1.3.7/BrowSync.dmg"
+  url "https://github.com/chentao1006/browsync/releases/download/v1.3.8/BrowSync.dmg"
   name "BrowSync"
   desc "Unified browsing experience across multiple browsers"
   homepage "https://github.com/chentao1006/browsync"
