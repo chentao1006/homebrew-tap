@@ -1,8 +1,8 @@
 cask "sidey" do
-  version "1.4.1"
-  sha256 "5bc724b6ba03d126d1f89c4fa7cea870011850409eb5598c534e5e79efc3fcfd"
+  version "1.4.2"
+  sha256 "dfdbf68a74fe26e81b49e9ff2ff18a167d8b67835936b3f88734d265ed83cf28"
 
-  url "https://github.com/chentao1006/sidey/releases/download/v1.4.1/Sidey.dmg"
+  url "https://github.com/chentao1006/sidey/releases/download/v1.4.2/Sidey.dmg"
   name "Sidey"
   desc "Context-aware AI assistant"
   homepage "https://github.com/chentao1006/sidey"
